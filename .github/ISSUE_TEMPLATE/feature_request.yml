@@ -1,0 +1,53 @@
+name: 功能建议
+description: 提出一个新功能建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题描述
+      description: 你遇到了什么问题？或者希望改进什么？
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望解决方案
+      description: 描述你希望如何解决这个问题
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 替代方案
+      description: 你考虑过哪些替代方案？
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 功能领域
+      options:
+        - 任务管理
+        - 项目管理
+        - 时间线
+        - 搜索
+        - 同步
+        - 宠物系统
+        - UI/UX
+        - 性能
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: 补充信息
+      description: 其他任何相关信息，如截图、参考链接等
+    validations:
+      required: false
